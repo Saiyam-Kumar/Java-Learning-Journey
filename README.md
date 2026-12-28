@@ -1,233 +1,87 @@
-# ☕ Java Learning Journey
+<div align="center">
 
-A structured repository documenting my journey of learning **Core Java**, starting from fundamental programming concepts and progressing through **Object-Oriented Programming, Exception Handling, File Handling, Multithreading, GUI Development (AWT & Swing), and JDBC**.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5382A1,100:E76F00&height=220&section=header&text=Java%20Learning%20Journey&fontSize=50&fontColor=ffffff&fontAlignY=35&animation=fadeIn&desc=From%20Core%20Java%20to%20JDBC&descSize=20&descAlignY=58" width="100%" alt="Java Learning Journey" />
 
-This repository contains practical examples, programs, and mini applications that helped me build a strong foundation in Java development.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=E76F00&center=true&vCenter=true&width=500&lines=Write+once%2C+run+anywhere.;OOP+%E2%86%92+Threads+%E2%86%92+GUI+%E2%86%92+JDBC)](https://git.io/typing-svg)
+
+![Java](https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Swing](https://img.shields.io/badge/AWT_%26_Swing-5382A1?style=for-the-badge)
+![JDBC](https://img.shields.io/badge/JDBC-4479A1?style=for-the-badge)
+
+</div>
 
 ---
 
-## 🏛 Learning Architecture
+## ✨ About
+
+A structured record of my journey learning **Core Java**, from programming fundamentals to **OOP, Exception Handling, File Handling, Multithreading, GUI Development and JDBC**. It contains practical examples, programs and mini applications that helped me build a strong foundation.
+
+## 🏛️ Learning Architecture
 
 ```mermaid
 flowchart TD
 
-    A["Java Fundamentals"]
-    B["Methods"]
+A["☕ Java Fundamentals"]
+B["🔧 Methods"]
 
-    subgraph Core Java
-        C["Object-Oriented Programming"]
-        D["Exception Handling"]
-        E["File Handling"]
-        F["IO Streams"]
-        G["Multithreading"]
-    end
+subgraph CORE["Core Java"]
+C["🧩 Object-Oriented Programming"]
+D["🚨 Exception Handling"]
+E["📁 File Handling"]
+F["🔄 IO Streams"]
+G["🧵 Multithreading"]
+end
 
-    subgraph GUI Development
-        H["AWT"]
-        I["Swing"]
-    end
+subgraph GUI["GUI Development"]
+H["🪟 AWT"]
+I["🎨 Swing"]
+end
 
-    subgraph Database
-        J["JDBC"]
-    end
+subgraph DB["Database"]
+J["🗄️ JDBC"]
+end
 
-    subgraph Future Learning
-        K["Spring Framework"]
-        L["Spring Boot"]
-    end
+subgraph NEXT["Future Learning"]
+K["🌱 Spring Framework"]
+L["🚀 Spring Boot"]
+end
 
-    A --> B
-    B --> C
-    C --> D
-    D --> E
-    E --> F
-    F --> G
-    G --> H
-    H --> I
-    I --> J
-    J -.-> K
-    K -.-> L
+A --> B --> C --> D --> E --> F --> G --> H --> I --> J
+J -.-> K -.-> L
+
+classDef done fill:#E76F00,stroke:#ffffff,color:#ffffff
+classDef next fill:#2d333b,stroke:#6DB33F,color:#ffffff,stroke-dasharray:5 5
+class A,B,C,D,E,F,G,H,I,J done
+class K,L next
 ```
 
----
+## 📚 What's Covered
 
-## 📚 Repository Structure
+| Stage | Topics |
+|:--|:--|
+| 🌱 **Basics** | Java Fundamentals, Methods |
+| 🧠 **Core Java** | OOP, Exception Handling, File Handling, IO Streams, Multithreading |
+| 🎨 **GUI** | AWT, Swing |
+| 🗄️ **Database** | JDBC |
+| 🔮 **Up Next** | Spring Framework, Spring Boot |
 
-```text
-01) Basics
-02) Methods
-03) Classes
-04) Exceptions
-05) File Handling
-06) IO Streams
-07) Multithreading
-08) AWT
-09) Swing
-10) JDBC
+## 🚀 Run a Program
+
+```bash
+javac FileName.java
+java FileName
 ```
 
----
-
-## 🚀 Topics Covered
-
-### 🔹 Java Fundamentals
-
-* Variables & Data Types
-* Operators
-* User Input
-* Conditional Statements
-* Loops
-* Arrays
-* Strings
-
-### 🔹 Methods
-
-* Method Declaration
-* Method Overloading
-* Parameters & Arguments
-* Return Types
-
-### 🔹 Object-Oriented Programming
-
-* Classes & Objects
-* Constructors
-* Inheritance
-* Polymorphism
-* Abstraction
-* Encapsulation
-
-### 🔹 Exception Handling
-
-* Try-Catch Blocks
-* Multiple Catch Blocks
-* Finally Block
-* Throw & Throws
-* Custom Exceptions
-
-### 🔹 File Handling
-
-* Reading Files
-* Writing Files
-* File Operations
-
-### 🔹 IO Streams
-
-* FileInputStream
-* FileOutputStream
-* Buffered Streams
-* Character Streams
-
-### 🔹 Multithreading
-
-* Thread Class
-* Runnable Interface
-* Thread Lifecycle
-* Synchronization
-
-### 🔹 AWT
-
-* Buttons
-* Labels
-* Text Fields
-* Checkboxes
-* Event Handling
-* Calculator Application
-
-### 🔹 Swing
-
-* Radio Buttons
-* Combo Boxes
-* Menus
-* Mouse Events
-* Dialog Boxes
-* Tabbed Panes
-* Form Applications
-
-### 🔹 JDBC
-
-* Database Connectivity
-* Creating Tables
-* Inserting Records
-* Reading Records
-* Updating Records
-* Deleting Records
-* Prepared Statements
-* SQL Injection Prevention
+> 💡 These commands suit single-file programs without a `package` line. JDBC programs also need your database driver on the classpath.
 
 ---
 
-## 🛠 Technologies Used
+<div align="center">
 
-* Java (JDK 21)
-* MySQL
-* MySQL Workbench
-* JDBC
-* AWT
-* Swing
-* Git
-* GitHub
-* VS Code
+### 👨‍💻 Made by [Saiyam Kumar](https://github.com/Saiyam-Kumar)
 
----
+⭐ **Star this repo if it helps you!** ⭐
 
-## 🎯 Purpose
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5382A1,100:E76F00&height=100&section=footer" width="100%" alt="" />
 
-This repository was created to:
-
-* Strengthen Core Java concepts
-* Understand Object-Oriented Programming
-* Learn Java GUI Development
-* Work with Databases using JDBC
-* Build a strong foundation before moving to advanced Java technologies
-
----
-
-## 📈 Current Progress
-
-✅ Java Fundamentals
-
-✅ Methods
-
-✅ Object-Oriented Programming
-
-✅ Exception Handling
-
-✅ File Handling
-
-✅ IO Streams
-
-✅ Multithreading
-
-✅ AWT
-
-✅ Swing
-
-✅ JDBC
-
----
-
-## 🎯 Next Learning Goals
-
-🔜 Spring Framework
-
-🔜 Spring Boot
-
-🔜 REST APIs
-
-🔜 Backend Development
-
-🔜 Full-Stack Java Applications
-
----
-
-## 👨‍💻 Author
-
-**Saiyam Kumar**
-
-Passionate about Java Development, Problem Solving, and Software Engineering.
-
-GitHub: https://github.com/Saiyam-Kumar
-
----
-
-⭐ If you found this repository useful, consider giving it a star.
+</div>
